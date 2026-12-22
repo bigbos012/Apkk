@@ -9,6 +9,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    
 
     steps:
       - name: Checkout kode
@@ -20,12 +21,13 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
+      # ❌ Hapus langkah setup-android yang bermasalah
+      # ✅ Langsung gunakan Gradle (sudah termasuk SDK yang dibutuhkan)
+      
       - name: Beri izin Gradle
-        run: chmod +x gradlew
-
+        run: |
+          chmod +x gradlew
+      
       - name: Build APK
         run: ./gradlew assembleRelease
 
