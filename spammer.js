@@ -1,4 +1,4 @@
-const TARGET = "https://api.telegram.org/bot6817255304:AAGrKP47-SpbAnI-u7GyKITnA6OgLmK4q3Y/sendMessage?parse_mode=markdown&chat_id=7064236060&text="; // Replace URL ini dengan URL yang ingin kamu jadikan target spam wkwk
+const TARGET = "https://api.telegram.org/bot8448627224:AAH-yfGcIglnMile1XSnAGnng7Jy4_K5xGo/sendMessage?parse_mode=markdown&chat_id=-5156552598&text="; // Replace URL ini dengan URL yang ingin kamu jadikan target spam wkwk
 const PESAN = `
 YAHAHAHAHAHAHAHAHAHAHAHAHAHA
 
