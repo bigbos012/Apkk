@@ -1,0 +1,32 @@
+name: Cek Bot Telegram
+
+on:
+  workflow_dispatch:
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil isi repositori
+        uses: actions/checkout@v4
+
+      - name: Daftar file yang mengandung kata kunci Telegram
+        run: |
+          echo "=== DAFTAR FILE & FOLDER YANG COCOK ==="
+          grep -rlIE \
+            --exclude-dir=.git \
+            --exclude-dir=.github \
+            'api\.telegram\.org|telegram|sendMessage|chat_id|bot[0-9]{6,}:' . \
+            | sort || echo "Tidak ada file teks yang cocok."
+
+      - name: Detail lokasi baris (token disensor otomatis)
+        run: |
+          echo "=== DETAIL FILE : BARIS ==="
+          grep -rnIE \
+            --exclude-dir=.git \
+            --exclude-dir=.github \
+            'api\.telegram\.org|telegram|sendMessage|chat_id|bot[0-9]{6,}:' . \
+            | head -n 200 \
+            | sed -E 's/(bot[0-9]{6,}:)[A-Za-z0-9_-]+/\1[DISENSOR]/g' \
+            | cut -c1-180 \
+            || echo "Tidak ada baris yang cocok."
